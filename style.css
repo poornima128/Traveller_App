@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+  background: #eef;
+  text-align: center;
+  padding: 50px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 20px;
+  cursor: pointer;
+}
+header {
+  background: #0a3d62;
+  padding: 15px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.page {
+  padding: 40px;
+  text-align: center;
+}
+
+.card {
+  background: #f1f1f1;
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 8px;
+}
